@@ -84,7 +84,7 @@ body {
     overflow: hidden;
     border-radius: 12px;
     border: 1px solid rgba(56, 189, 248, 0.3);
-    background: #000 url("./img/space.png") repeat-x 0 0;
+    background: #000 url("../img/space.png") repeat-x 0 0;
     background-size: auto 100%;
     animation: scroll-space 22s linear infinite;
 }
